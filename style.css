@@ -1,0 +1,100 @@
+:root {
+    font-family: "Open Sans", sans-serif;
+    font-size: 16px;
+    color: #1B1B1B;
+}
+
+body {
+    margin: 0;
+    padding: 0 16px;
+    background-color: #F5F4F0;
+}
+
+.insight {
+    color: #E1624F;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+h1 {
+    font-size: 36px;
+}
+
+h2 {
+    font-size: 32px;
+}
+
+h3 {
+    font-size: 28px;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 28px;
+}
+
+p {
+    color: #333333;
+    text-align: justify;
+}
+
+main {
+    max-width: 1120px;
+    margin: auto;
+}
+
+#legend {
+    text-align: center;
+    font-style: italic;
+}
+
+#hero {
+    margin-bottom: 48px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #E6E6E6;
+}
+
+section div {
+    margin-bottom: 56px;
+}
+
+.good-for {
+    font-weight: 700;
+}
+
+#conclusion {
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid #E6E6E6;
+}
+
+#conclusion-text {
+    text-align: center;
+}
+
+footer {
+    font-family: 'Times New Roman', Times, serif;
+    margin: auto;
+    text-align: center;
+    padding: 48px 0;
+}
+
+ul li {
+    font-weight: 700;
+}
+
+.color-blue {
+    color: #0C51A7;
+}
+
+.color-purple {
+    color: #591B98;
+}
+
+.color-pink {
+    color: #E5245E;
+}
+
+.color-orange {
+    color: #E95E10;
+}
